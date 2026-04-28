@@ -15,8 +15,8 @@
 ## 👋 About Me
 
 🧑‍💻 I'm **Gooob**, Goober.<br/>
-💼 Based in **Santa Catarina, Brazil**, working at ****.<br/>
-🌱 Currently learning: **Cool Stuff**<br/>
+💼 I live in **Santa Catarina, Brazil**.
+🌱 Currently learning: **Cool Stuff**
 💬 Ask me about: **Idk**<br/>
 ⚡ Fun fact: Cool Stuff Is Cool
 
